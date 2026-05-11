@@ -1,0 +1,2 @@
+# Hashmining
+Hash mining
